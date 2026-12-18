@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:background="#F7F5F2">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="EDITOR DE FOTOGRAFÍAS" android:textStyle="bold" android:textSize="20sp"
+            android:textColor="#263238" android:paddingBottom="8dp" />
+        <ImageView android:id="@+id/img" android:layout_width="match_parent" android:layout_height="280dp"
+            android:background="#E8E1D9" android:contentDescription="@string/desc_imagen" android:scaleType="fitCenter" />
+        <TextView android:id="@+id/txtInfo" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:paddingTop="8dp" android:paddingBottom="8dp" android:textColor="#37474F" android:textSize="13sp"
+            android:accessibilityLiveRegion="polite" />
+        <Button android:id="@+id/btnElegir" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Elegir fotografía" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="FILTROS" android:textStyle="bold" android:textColor="#263238" android:paddingTop="8dp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/btnOriginal" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Restablecer" />
+            <Button android:id="@+id/btnGris" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Blanco y negro" />
+            <Button android:id="@+id/btnRotar" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Girar 90°" />
+        </LinearLayout>
+        <TextView android:id="@+id/txtBrillo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Brillo: 0" android:textColor="#263238" />
+        <SeekBar android:id="@+id/seekBrillo" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/txtContraste" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Contraste: 100%" android:textColor="#263238" />
+        <SeekBar android:id="@+id/seekContraste" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <Button android:id="@+id/btnExportar" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Comparar formatos y guardar en galería" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="La comparativa muestra tamaño (KB) y tiempo (ms) de JPEG, PNG y WebP. La imagen final se guarda en Pictures/UD3." 
+            android:textSize="12sp" android:textColor="#546E7A" android:paddingTop="4dp" />
+    </LinearLayout>
+</ScrollView>
